@@ -1,0 +1,1 @@
+Use the GND stitching pattern in the rectangle X 6040–6585 mil, Y 3200–3410 mil to fill suitable areas. Keep existing tracks and vias in place.

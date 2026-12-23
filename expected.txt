@@ -1,0 +1,6 @@
+Reference columns, rows, pitch (mil) 6 4 102.4 51.2
+Named non-GND straight tracks 3024
+R67 NetR67_1 ideal / actual X, shift, clearance in mm 105.3056 104.61201 -0.69359 0.31862
+Old / total / added / on grid / off grid 337 2292 1955 1160 795
+Projected / actual: outer circle intersects named non-GND straight tracks 226 0
+Projection only. No tracks moved. Pads, arcs and DRC rules are outside this test.
